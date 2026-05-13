@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+.env
+
+# training outputs
+**/checkpoints/
+wandb/
+
+# local datasets (large)
+datasets/
+**/datasets/
+
+.idea/
+.vscode/
+*.log
